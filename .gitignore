@@ -1,0 +1,44 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.unityproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vs/
+.vscode/
+.idea/
+*.apk
+*.aab
+*.unitypackage
+crashlytics-build.properties
+
+# builds and test output (rebuild with Borrowed Shadow > Build Windows Player)
+/[Bb]uilds/
+/AutoDemo/
+
+# design review renders (large, not needed to build the game)
+/ArtReview/
+
+# stray thumbnail folders
+**/.thumbnails/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
